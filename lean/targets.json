@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261224-222758-FCF5-OddPrimeProductSevenElevenths",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fe58511662a52d21e56c26ffe67ccafe2ac0b5e7252b3426158d6774359d0a6a",
+      "source": {
+        "revision": "c24ab5125dd19729956717ea6228a921c3139aad",
+        "path": "README.md",
+        "sha256": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b",
+        "authors": [
+          "BHZ"
+        ],
+        "locator": "MathOverflow question 366052, revision one, sole paragraph",
+        "prior_credit": "BHZ posed the equation. Marius Tărnăuceanu records the cyclic product formula. Péter P. Pálfy and Alex D. Simonyi discuss the comparison with a cyclic group of the same order."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a nonempty finite set $S$ of odd primes and a choice of natural numbers $a_p$ for $p\\in S$ such that\n$$\\prod_{p\\in S}\\frac{p^{2a_p+1}+1}{(p+1)p^{2a_p}}=\\frac{7}{11}\\,?$$",
+          "title": "Can a product over odd primes equal seven elevenths?",
+          "value": "It tests exact attainment of a rational value by the normalized sum of element orders of cyclic groups of odd order."
+        },
+        "zh": {
+          "statement": "是否存在非空有限奇素数集合 $S$，并能为每个 $p\\in S$ 选取自然数 $a_p$，使得\n$$\\prod_{p\\in S}\\frac{p^{2a_p+1}+1}{(p+1)p^{2a_p}}=\\frac{7}{11}\\,?$$",
+          "title": "一类奇素数上的有限乘积能否恰好等于十一分之七？",
+          "value": "它检验奇数阶循环群的元素阶之和除以群阶平方后，能否恰好取到指定的有理数。"
+        }
+      }
+    }
+  }
 }
