@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Is there any set",
+      "id": "exists",
+      "lean_fragment": "∃ (S : Finset ℕ) (a : ℕ → ℕ), S.Nonempty",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "odd primes",
+      "id": "primes",
+      "lean_fragment": "∀ p ∈ S, p.Prime ∧ Odd p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "natural numbers $a_1,..., a_k$",
+      "id": "exponents",
+      "lean_fragment": "(a : ℕ → ℕ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "{p_1^{2a_1+1}+1 \\over p_1+1}\\times ....\\times {p_k^{2a_k+1}+1 \\over p_k+1}",
+      "id": "left",
+      "lean_fragment": "11 * (∏ p ∈ S, (p ^ (2 * a p + 1) + 1))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "={7\\over 11} p_1^{2a_1} ... p_k^{2a_k}",
+      "id": "right",
+      "lean_fragment": "7 * (∏ p ∈ S, ((p + 1) * p ^ (2 * a p)))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c24ab5125dd19729956717ea6228a921c3139aad",
+  "reading": {
+    "en": {
+      "contribution": "This asks whether one specific rational value is attained exactly. Bounds for a ratio with the sum of element orders of a cyclic group in the denominator address a different question.",
+      "credit": "BHZ posed the equation. Marius Tărnăuceanu records the cyclic product formula. Péter P. Pálfy and Alex D. Simonyi discuss the comparison with a cyclic group of the same order.",
+      "motivation": "In a cyclic group of odd order, divide the sum of all element orders by the square of the group order. The prime powers in the group order give exactly the factors in this product.",
+      "statement": "Is there a nonempty finite set $S$ of odd primes and a choice of natural numbers $a_p$ for $p\\in S$ such that\n$$\\prod_{p\\in S}\\frac{p^{2a_p+1}+1}{(p+1)p^{2a_p}}=\\frac{7}{11}\\,?$$",
+      "title": "Can a product over odd primes equal seven elevenths?"
+    },
+    "zh": {
+      "contribution": "问题要求这个比值精确取到指定的有理数。另一些文献用同阶循环群的元素阶之和作分母，那里的界不能回答这道题。",
+      "credit": "方程由 BHZ 提出。Marius Tărnăuceanu 的论文列出循环群的乘积公式。Péter P. Pálfy 和 Alex D. Simonyi 的论文讨论与同阶循环群的比较。",
+      "motivation": "把奇数阶循环群中所有元素的阶相加，再除以群阶的平方。群阶的每个素数幂因子恰好给出题中乘积的一项。",
+      "statement": "是否存在非空有限奇素数集合 $S$，并能为每个 $p\\in S$ 选取自然数 $a_p$，使得\n$$\\prod_{p\\in S}\\frac{p^{2a_p+1}+1}{(p+1)p^{2a_p}}=\\frac{7}{11}\\,?$$",
+      "title": "一类奇素数上的有限乘积能否恰好等于十一分之七？"
+    }
+  },
+  "repository": "lean4human/L4H-20261224-222758-FCF5-OddPrimeProductSevenElevenths",
+  "review_scope": {
+    "boundary_cases": "For exponent zero the numerator and denominator of that factor both equal the prime plus one. Dropping all such primes leaves the product unchanged. An empty product equals one and cannot give seven elevenths.",
+    "correspondence": {
+      "conclusion": "One choice of the prime set and exponents satisfies the equation. The author’s tentative negative answer is not asserted.",
+      "correspondence": "Divide the original equation by the product of the even powers to obtain the displayed normalized product. Each prime is positive. Multiply by eleven and every positive denominator to obtain the natural-number equality in the target. Each step is reversible.",
+      "definitions": "The finite set represents the listed primes without repetition. The exponent function is evaluated only on that set. Any chosen exponents can be extended by zero outside it.",
+      "hypotheses": "Each prime occurs once. Exponents may be zero, since a zero exponent gives a factor of one and can be omitted. If every exponent is zero, the product is one. Thus requiring positive exponents gives the same existence question.",
+      "reviewer": "site-review-0iqSjtfpAFxw0Vmsrm1FDLgDN8a08ocWibTuu0RjTD4",
+      "scope": "No fixed bound on the primes, their number or the exponents is imposed. Allowing zero and deleting the resulting factors of one preserves existence.",
+      "source_statement": "Is there a nonempty finite set $S$ of odd primes and a choice of natural numbers $a_p$ for $p\\in S$ such that\n$$\\prod_{p\\in S}\\frac{p^{2a_p+1}+1}{(p+1)p^{2a_p}}=\\frac{7}{11}\\,?$$"
+    },
+    "dependencies": "Mathlib natural numbers, primality, oddness, finite sets, powers and finite products. The target uses no group-theoretic result.",
+    "domains": "A nonempty finite set of distinct odd primes and one natural number for each prime. The displayed equation is an equality of rational numbers.",
+    "nonvacuity": "The singleton containing three with exponent one is an admissible input. Its factor is twenty-eight divided by thirty-six.",
+    "preparer": "site-publication-c24ab5125dd19729956717ea6228a921c3139aad",
+    "reviewer": "site-review-0iqSjtfpAFxw0Vmsrm1FDLgDN8a08ocWibTuu0RjTD4",
+    "source_sha256": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b",
+    "target_digest": "fe58511662a52d21e56c26ffe67ccafe2ac0b5e7252b3426158d6774359d0a6a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "BHZ"
+    ],
+    "locator": "MathOverflow question 366052, revision one, sole paragraph",
+    "path": "README.md",
+    "prior_credit": "BHZ posed the equation. Marius Tărnăuceanu records the cyclic product formula. Péter P. Pálfy and Alex D. Simonyi discuss the comparison with a cyclic group of the same order.",
+    "revision": "c24ab5125dd19729956717ea6228a921c3139aad",
+    "sha256": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b"
+  },
+  "source_digest": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b",
+  "sources": {
+    "README.md": {
+      "sha256": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∃ (S : Finset ℕ) (a : ℕ → ℕ), S.Nonempty ∧\n    (∀ p ∈ S, p.Prime ∧ Odd p) ∧\n    11 * (∏ p ∈ S, (p ^ (2 * a p + 1) + 1)) =\n      7 * (∏ p ∈ S, ((p + 1) * p ^ (2 * a p)))\n",
+    "state": "preparing",
+    "target_digest": "fe58511662a52d21e56c26ffe67ccafe2ac0b5e7252b3426158d6774359d0a6a"
+  },
+  "target_id": "proposition"
+}

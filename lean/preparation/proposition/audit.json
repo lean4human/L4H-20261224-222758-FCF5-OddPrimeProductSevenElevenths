@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For the empty input the cleared equation has left side eleven and right side seven.",
+      "clause": "exists",
+      "conclusion": "A single pair of witnesses must satisfy the membership condition and the complete product equation.",
+      "definitions": "A finset gives the finite set without repetitions, and the function supplies an exponent at each member.",
+      "dependencies": "The finite commutative product forgets the order of the primes without losing any factor.",
+      "hypotheses": "The nonemptiness hypothesis excludes the empty set, on which both independent products would be one.",
+      "nonvacuity": "The singleton consisting of three is admissible, with the equation still to be tested on its exponent.",
+      "quantifiers": "Existence ranges over finite prime sets and functions assigning natural exponents, with no prescribed size.",
+      "scope_and_credit": "BHZ's first MathOverflow revision asks one existential question and expresses doubt about its answer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three is the smallest eligible prime. Sets containing one or two violate the membership condition.",
+      "clause": "primes",
+      "conclusion": "The product equality ranges over exactly the selected odd primes without bounding their magnitudes.",
+      "definitions": "Natural primality and oddness implement odd primes, with distinctness implemented by the finset.",
+      "dependencies": "Mathlib supplies natural primality and the parity predicate used by the target.",
+      "hypotheses": "Two fails oddness and any odd composite fails primality. Values outside the set have no restrictions.",
+      "nonvacuity": "The set containing three and five satisfies every membership condition for any assignment of exponents.",
+      "quantifiers": "The universal membership test applies to each member of the same set chosen by the existential quantifier.",
+      "scope_and_credit": "The words odd primes and the source's set braces fix the domain independently of the cyclic-group interpretation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At exponent zero the normalized factor is the prime plus one divided by itself, so it equals one.",
+      "clause": "exponents",
+      "conclusion": "The two powers at a selected prime have exponents twice the function value plus one, and twice that value.",
+      "definitions": "The indexed exponent at a prime in the source is represented by the function value at that prime.",
+      "dependencies": "The assigned Lean declaration uses natural-number powers and needs no proof that the original per-factor divisions are integral.",
+      "hypotheses": "If natural numbers start at one in the source, delete any selected prime whose exponent in Lean is zero.",
+      "nonvacuity": "For three and exponent one the original numerator after dividing by four is seven and the even power is nine.",
+      "quantifiers": "The exponent function permits a separate choice for each prime before imposing the entire equation.",
+      "scope_and_credit": "The original wording allows natural exponents. Extending a choice arbitrarily outside the selected set preserves its product.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At exponent zero the numerator equals the prime plus one, which cancels the same term on the right.",
+      "clause": "left",
+      "conclusion": "Multiplication by eleven times the product of prime successors yields precisely the natural-number left side.",
+      "definitions": "Each factor is the prime to the indicated odd exponent plus one. Eleven comes from clearing the fixed fraction.",
+      "dependencies": "The commutative finite product coincides with the written list under any enumeration of its distinct primes.",
+      "hypotheses": "Every prime plus one is positive, so multiplying by the product of those denominators preserves equivalence.",
+      "nonvacuity": "For the singleton three and exponent one this side is eleven times twenty-eight, or three hundred eight.",
+      "quantifiers": "With the set and exponent choices fixed, every product term is indexed by one member of that set.",
+      "scope_and_credit": "Tărnăuceanu's 2019 Lemma 1.2 and 2026 page 2 identify this odd power expression in the cyclic sum-of-orders formula.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For three and exponent zero the two cleared values are forty-four and twenty-eight, reflecting a normalized value of one.",
+      "clause": "right",
+      "conclusion": "Dividing the cleared equality by eleven times the product of the successors recovers the source equation.",
+      "definitions": "The coefficient is seven, and every factor is the prime successor times the prime to the indicated even power.",
+      "dependencies": "Multiplication in the naturals gives the cleared equality. Inclusion into the rationals preserves and reflects that equality.",
+      "hypotheses": "Each prime and its successor are positive, making both original denominator-clearing steps reversible.",
+      "nonvacuity": "For three and exponent one this side is seven times thirty-six, or two hundred fifty-two, and the normalized factor is seven ninths.",
+      "quantifiers": "The right product uses the same chosen set and exponents as the left product, without any fresh choices.",
+      "scope_and_credit": "Pálfy and Simonyi's page 1 comparison uses the cyclic sum of orders as its denominator and leaves this attainment question open.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "569e842dae0e6db55217b4a9d621e0a37b4e74e099f9092b969732c032dfac0c",
+  "repository": "lean4human/L4H-20261224-222758-FCF5-OddPrimeProductSevenElevenths",
+  "reviewer_operation": "site-review-0iqSjtfpAFxw0Vmsrm1FDLgDN8a08ocWibTuu0RjTD4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The sole paragraph gives an existence question for a finite set of distinct odd primes and their natural exponents. The single target preserves those choices and the displayed equation. Clearing the denominators with positivity gives a reversible change of presentation. The original author's tentative view leaves the existence question unchanged.",
+  "source_digest": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b",
+  "target_id": "proposition"
+}
