@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "fe58511662a52d21e56c26ffe67ccafe2ac0b5e7252b3426158d6774359d0a6a",
-      "source": {
-        "revision": "c24ab5125dd19729956717ea6228a921c3139aad",
-        "path": "README.md",
-        "sha256": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b",
-        "authors": [
-          "BHZ"
-        ],
-        "locator": "MathOverflow question 366052, revision one, sole paragraph",
-        "prior_credit": "BHZ posed the equation. Marius Tărnăuceanu records the cyclic product formula. Péter P. Pálfy and Alex D. Simonyi discuss the comparison with a cyclic group of the same order."
-      },
       "reading": {
         "en": {
           "statement": "Is there a nonempty finite set $S$ of odd primes and a choice of natural numbers $a_p$ for $p\\in S$ such that\n$$\\prod_{p\\in S}\\frac{p^{2a_p+1}+1}{(p+1)p^{2a_p}}=\\frac{7}{11}\\,?$$",
@@ -35,7 +23,43 @@
           "title": "一类奇素数上的有限乘积能否恰好等于十一分之七？",
           "value": "它检验奇数阶循环群的元素阶之和除以群阶平方后，能否恰好取到指定的有理数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For exponent zero the numerator and denominator of that factor both equal the prime plus one. Dropping all such primes leaves the product unchanged. An empty product equals one and cannot give seven elevenths.",
+        "correspondence": {
+          "conclusion": "One choice of the prime set and exponents satisfies the equation. The author’s tentative negative answer is not asserted.",
+          "correspondence": "Divide the original equation by the product of the even powers to obtain the displayed normalized product. Each prime is positive. Multiply by eleven and every positive denominator to obtain the natural-number equality in the target. Each step is reversible.",
+          "definitions": "The finite set represents the listed primes without repetition. The exponent function is evaluated only on that set. Any chosen exponents can be extended by zero outside it.",
+          "hypotheses": "Each prime occurs once. Exponents may be zero, since a zero exponent gives a factor of one and can be omitted. If every exponent is zero, the product is one. Thus requiring positive exponents gives the same existence question.",
+          "reviewer": "site-review-0iqSjtfpAFxw0Vmsrm1FDLgDN8a08ocWibTuu0RjTD4",
+          "scope": "No fixed bound on the primes, their number or the exponents is imposed. Allowing zero and deleting the resulting factors of one preserves existence.",
+          "source_statement": "Is there a nonempty finite set $S$ of odd primes and a choice of natural numbers $a_p$ for $p\\in S$ such that\n$$\\prod_{p\\in S}\\frac{p^{2a_p+1}+1}{(p+1)p^{2a_p}}=\\frac{7}{11}\\,?$$"
+        },
+        "dependencies": "Mathlib natural numbers, primality, oddness, finite sets, powers and finite products. The target uses no group-theoretic result.",
+        "domains": "A nonempty finite set of distinct odd primes and one natural number for each prime. The displayed equation is an equality of rational numbers.",
+        "evidence": {
+          "audit_sha256": "aa805261d2a5445a028dea09d755a0bba70801c2a03f2ed20fcd8789d7da16b6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "569e842dae0e6db55217b4a9d621e0a37b4e74e099f9092b969732c032dfac0c"
+        },
+        "nonvacuity": "The singleton containing three with exponent one is an admissible input. Its factor is twenty-eight divided by thirty-six.",
+        "preparer": "site-publication-c24ab5125dd19729956717ea6228a921c3139aad",
+        "reviewer": "site-review-0iqSjtfpAFxw0Vmsrm1FDLgDN8a08ocWibTuu0RjTD4",
+        "source_sha256": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b",
+        "target_digest": "fe58511662a52d21e56c26ffe67ccafe2ac0b5e7252b3426158d6774359d0a6a"
+      },
+      "source": {
+        "authors": [
+          "BHZ"
+        ],
+        "locator": "MathOverflow question 366052, revision one, sole paragraph",
+        "path": "README.md",
+        "prior_credit": "BHZ posed the equation. Marius Tărnăuceanu records the cyclic product formula. Péter P. Pálfy and Alex D. Simonyi discuss the comparison with a cyclic group of the same order.",
+        "revision": "c24ab5125dd19729956717ea6228a921c3139aad",
+        "sha256": "f76f7a2ab4c42ae0066d2d24e9e6baa72b6ec2544a24a845b8cddd1b072a787b"
+      },
+      "state": "ready",
+      "target_digest": "fe58511662a52d21e56c26ffe67ccafe2ac0b5e7252b3426158d6774359d0a6a"
     }
   }
 }
